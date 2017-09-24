@@ -1,3 +1,3 @@
-[EN] [\[CN\]](Sandbox-CN)
+Language: [EN] [\[CN\]](Sandbox-CN)
 
 [WIP]
