@@ -1,4 +1,4 @@
-[\[EN\]](Sandbox-EN) [CN]
+语言：[\[EN\]](Sandbox-EN) [CN]
 
 【WIP】
 
