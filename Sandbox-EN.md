@@ -1,3 +1,3 @@
-[EN] [CN](Sandbox-CN)
+[EN] [\[CN\]](Sandbox-CN)
 
 [WIP]
