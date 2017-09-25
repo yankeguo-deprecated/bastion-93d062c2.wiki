@@ -1,3 +1,3 @@
-语言：[\[EN\]](Agent_EN) [CN]
+语言：[\[EN\]](Agent-EN) [CN]
 
 [WIP]
