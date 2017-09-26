@@ -19,13 +19,13 @@ Bastion Agent 可以运行在各种 Linux 系统上，只需要满足以下条�
 
 ## 安装 Agent
 
-1. 下载可执行文件 `blackbox`
+**下载可执行文件 `blackbox`**
 
 前往 https://github.com/go-ireul/bastion/releases 下载 `blackbox-vXXXXXX-linux-amd64.zip` 文件，解压得到可执行文件 `blackbox`
 
-2. 将可执行文件放置在常见位置，比如 `/usr/local/bin`
+将可执行文件放置在常见位置，比如 `/usr/local/bin`
 
-3. 创建配置文件 `/etc/blackbox.yaml`
+**创建配置文件 `/etc/blackbox.yaml`**
 
 ```yaml
 token: xxxxxxxxxxxxxx
@@ -35,11 +35,9 @@ host: https://ebs.example.com
 
 `host` Bastion 服务器地址，包含 `http://` 前缀，尾部**不能**有 `/`
 
-4. 配置 crontab
+**配置 `crontab`**
 
-在 `root` 用户下，使用 `crontab -e` 命令，创建 `crontab`
-
-增加如下一行记录即可完成配置
+在 `root` 用户下，使用 `crontab -e` 命令，增加如下一行
 
 ```crontab
 * * * * * /usr/local/bin/blackbox
